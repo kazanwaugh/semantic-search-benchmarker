@@ -1,0 +1,252 @@
+[
+  {
+    "id": "E01",
+    "category": "exact",
+    "query": "response_model_exclude_unset",
+    "evidence": [
+      {
+        "document": "tutorial-response-model.md",
+        "quote": "Use the `response_model_exclude_unset` parameter"
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "category": "exact",
+    "query": "app.dependency_overrides",
+    "evidence": [
+      {
+        "document": "advanced-testing-dependencies.md",
+        "quote": "Use the `app.dependency_overrides` attribute"
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "category": "exact",
+    "query": "CORSMiddleware allow_headers max_age",
+    "evidence": [
+      {
+        "document": "tutorial-cors.md",
+        "quote": "`max_age` - Sets a maximum time in seconds"
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "category": "exact",
+    "query": "RequestValidationError exception_handler",
+    "evidence": [
+      {
+        "document": "tutorial-handling-errors.md",
+        "quote": "@app.exception_handler(RequestValidationError)"
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "category": "exact",
+    "query": "uvicorn --workers CLI option",
+    "evidence": [
+      {
+        "document": "deployment-server-workers.md",
+        "quote": "`--workers` CLI option"
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "category": "exact",
+    "query": "FastAPI background add_task",
+    "evidence": [
+      {
+        "document": "tutorial-background-tasks.md",
+        "quote": "with the method `.add_task()`"
+      }
+    ]
+  },
+  {
+    "id": "E07",
+    "category": "exact",
+    "query": "response_model_include response_model_exclude",
+    "evidence": [
+      {
+        "document": "tutorial-response-model.md",
+        "quote": "### `response_model_include` and `response_model_exclude`"
+      }
+    ]
+  },
+  {
+    "id": "E08",
+    "category": "exact",
+    "query": "root_path proxy prefix",
+    "evidence": [
+      {
+        "document": "advanced-behind-a-proxy.md",
+        "quote": "About proxies with a stripped path prefix"
+      }
+    ]
+  },
+  {
+    "id": "E09",
+    "category": "exact",
+    "query": "HeroPublic and HeroCreate SQLModel data models",
+    "evidence": [
+      {
+        "document": "tutorial-sql-databases.md",
+        "quote": "#### `HeroPublic` - the public *data model*"
+      },
+      {
+        "document": "tutorial-sql-databases.md",
+        "quote": "#### `HeroCreate` - the *data model* to create a hero"
+      }
+    ]
+  },
+  {
+    "id": "E10",
+    "category": "exact",
+    "query": "ORJSONResponse Use ORJSONResponse",
+    "evidence": [
+      {
+        "document": "advanced-custom-response.md",
+        "quote": "## Use `ORJSONResponse`"
+      }
+    ]
+  },
+  {
+    "id": "C01",
+    "category": "conceptual",
+    "query": "Deliver a notification after the client has already received its reply",
+    "evidence": [
+      {
+        "document": "tutorial-background-tasks.md",
+        "quote": "You can define background tasks to be run *after* returning a response."
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "category": "conceptual",
+    "query": "Swap a real remote identity provider for a fake account in automated checks",
+    "evidence": [
+      {
+        "document": "advanced-testing-dependencies.md",
+        "quote": "use a custom dependency that returns a mock user"
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "category": "conceptual",
+    "query": "Initialize an expensive machine learning resource once before serving first traffic",
+    "evidence": [
+      {
+        "document": "advanced-events.md",
+        "quote": "load the model before the requests are handled"
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "category": "conceptual",
+    "query": "Take advantage of several CPU cores by launching additional server processes",
+    "evidence": [
+      {
+        "document": "deployment-server-workers.md",
+        "quote": "to take advantage of **multi-core CPUs**"
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "category": "conceptual",
+    "query": "Accept a large uploaded attachment without keeping the entire thing in memory",
+    "evidence": [
+      {
+        "document": "tutorial-request-files.md",
+        "quote": "## File Parameters with `UploadFile`"
+      }
+    ]
+  },
+  {
+    "id": "C06",
+    "category": "conceptual",
+    "query": "Send pieces of a long download progressively rather than building the whole body first",
+    "evidence": [
+      {
+        "document": "advanced-custom-response.md",
+        "quote": "### Using `StreamingResponse` with file-like objects"
+      }
+    ]
+  },
+  {
+    "id": "C07",
+    "category": "conceptual",
+    "query": "Let a browser app from a different web address call an API with approval",
+    "evidence": [
+      {
+        "document": "tutorial-cors.md",
+        "quote": "## Use `CORSMiddleware`"
+      }
+    ]
+  },
+  {
+    "id": "C08",
+    "category": "conceptual",
+    "query": "Use a substitute for production dependencies in tests and clear it afterwards",
+    "evidence": [
+      {
+        "document": "advanced-testing-dependencies.md",
+        "quote": "you put as a key the original dependency (a function)"
+      },
+      {
+        "document": "advanced-testing-dependencies.md",
+        "quote": "Then you can reset your overrides (remove them)"
+      }
+    ]
+  },
+  {
+    "id": "C09",
+    "category": "conceptual",
+    "query": "Allow more than one value for the same incoming HTTP header",
+    "evidence": [
+      {
+        "document": "tutorial-header-params.md",
+        "quote": "## Duplicate headers"
+      }
+    ]
+  },
+  {
+    "id": "C10",
+    "category": "conceptual",
+    "query": "Make browser clients keep a connection open to exchange messages in both directions",
+    "evidence": [
+      {
+        "document": "advanced-websockets.md",
+        "quote": "## WebSockets client"
+      }
+    ]
+  },
+  {
+    "id": "C11",
+    "category": "conceptual",
+    "query": "Decide which fields can be returned to clients instead of exposing the full submitted object",
+    "evidence": [
+      {
+        "document": "tutorial-response-model.md",
+        "quote": "## Add an output model"
+      }
+    ]
+  },
+  {
+    "id": "C12",
+    "category": "conceptual",
+    "query": "Expose the app under a URL segment added by an intermediary",
+    "evidence": [
+      {
+        "document": "advanced-behind-a-proxy.md",
+        "quote": "## About proxies with a stripped path prefix"
+      }
+    ]
+  }
+]
